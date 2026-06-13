@@ -1,0 +1,56 @@
+.App {
+  padding: 0 10px;
+}
+
+.players-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.players-table td,
+.players-table th {
+  border: 1px solid #000;
+  padding: 8px;
+}
+
+.show { display: table-row; }
+.hide { display: none; }
+
+.page-num {
+  margin-right: 0.4rem;
+  cursor: pointer;
+}
+
+.page-num.active {
+  font-weight: 700;
+}
+
+/* Ключевое - фиксированные размеры SVG как в примере */
+svg {
+  width: 1000px;
+  height: 500px;
+}
+
+svg path, line {
+  fill: none;
+  stroke: black;
+  stroke-width: 1px;
+}
+
+svg text {
+  font: 8px Verdana;
+}
+
+.oy-block {
+  display: inline-block;
+}
+
+.oy-error {
+  display: inline-block;
+  border: 2px solid red;
+  padding: 8px;
+}
+
+.error-message {
+  color: red;
+}
